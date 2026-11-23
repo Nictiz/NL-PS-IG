@@ -1,19 +1,20 @@
-#### Introduction
+### Introduction
 
-This design describes the data exchange mechanisms used by the NL-PS. The functional scope and allocation of responsibilities are defined in the [functional design][fo]. Requirements for identification, authorization, and addressing are determined by the infrastructure used.
+This design describes the exchange techniques for the Patient Summary for the Netherlands (NL-PS). The functional scope and division of roles are outlined in the [functional design][fo]. Interoperability requirements for identification, authorization, and addressing are determined by the infrastructure used.
 
-##### Parent specifications
+### Relationship with EPS and IPS
 
-The NL-PS also conforms to the [EPS][eps] specifications, which in turn conform to the [IPS][ips] specifications. This conformance is declared using the ["complies with profile"][complies] extension.
+The NL-PS is the Dutch implementation of the [European Patient Summary (EPS)][eps], which builds upon the [International Patient Summary (IPS)][ips]. Conformity with the [EPS][eps] is ensured through the [“complies with profile”][complies] extension.
 
-#### Transactions
+### Transactions
 
-##### Retrieving and providing the NL-PS
+#### Retrieving and Providing the NL-PS
 
-###### FHIR query specification
+##### FHIR Operations
 
-The NL-PS is retrieved using the FHIR `$summary` operation; see the [IPS operation definition][summary]. The operation supports GET and POST; the examples use GET. The response is a `Bundle` with `type=document`. See also the [FHIR document specification][fhirdoc].
-Request using a patient-specific bearer token and the corresponding logical Patient ID:
+Due to its relationship with the IPS, the NL-PS can be retrieved via the FHIR operations [\$summary][summary] or [\$docref][docref]; see the page [IPS Data Generation and Inclusion][inclusion]. The operation supports GET and POST; the examples use GET.
+For $summary, the client specifies the NL-PS-Composition profile using the `profile` parameter. This parameter is required within NL-PS, although it is optional in the IPS operation definition. The server must support this profile.
+Upon a successful call, the server returns an [FHIR document][fhirdoc]: a `Bundle` with `type = document`, whose first resource is a `Composition` that conforms to the requested profile.
 
 ```http
 GET [base]/Patient/[id]/$summary?profile=http://ig.nictiz.nl/nlps/StructureDefinition/nl-PatientSummary
@@ -21,22 +22,14 @@ Authorization: Bearer [token]
 Accept: application/fhir+json or fhir+xml
 ```
 
-For both options, the NL-PS profile is explicitly requested using the `profile` parameter. This parameter is optional in the IPS operation definition; the server must support the requested NL-PS profile.
-
-###### Patient identification
-
-There are two options for patient identification. Both are subject to the access policies of the infrastructure used.
-
-1. **Bearer tokens.** The patient context is established using a patient-specific bearer token. The association between the token and the patient is determined by the infrastructure agreements. The client sends the token in the HTTP header `Authorization: Bearer [token]`, as specified in [RFC 6750][bearer]. The `[id]` in the request below must match the patient context of the token.
-2. **Patient identifiers from an internal system.** The client supplies the patient identifier from the internal system using the `identifier` operation parameter, including the identifier system and value (`[system]%7C[value]` in the URL). This option requires server support. The server maps the identifier to the patient in its own system.
+The query does not explicitly specify a patient selection method. For this, we refer to the “Authentication” chapter of the [Generic Functions for Data Exchange][GFauth] standard, which is being developed by the Ministry of Health, Welfare, and Sport (VWS).
 
 [fo]: https://ig.nictiz.nl/nlps/nl/functional-design.html
 [eps]: https://build.fhir.org/ig/hl7-eu/eps/en/index.html
 [ips]: https://build.fhir.org/ig/HL7/fhir-ips/en/index.html
 [complies]: https://build.fhir.org/ig/HL7/fhir-extensions/en/StructureDefinition-structuredefinition-compliesWithProfile.html
 [fhirdoc]: https://hl7.org/fhir/R4/documents.html
-[profiel]: https://ig.nictiz.nl/nlps/nl/StructureDefinition-nl-PatientSummary.html
-[gbb]: https://ig.nictiz.nl/gbb/nl/
-[documenten]: https://hl7.org/fhir/R4/documents.html
 [summary]: https://build.fhir.org/ig/HL7/fhir-ips/en/OperationDefinition-summary.html
-[bearer]: https://www.rfc-editor.org/rfc/rfc6750.html
+[docref]: http://hl7.org/fhir/uv/ipa/OperationDefinition-docref.html
+[inclusion]: https://build.fhir.org/ig/HL7/fhir-ips/en/Generation-and-Data-Inclusion.html
+[GFauth]: https://minvws.github.io/generiekefuncties-docs/en/authentication.html
