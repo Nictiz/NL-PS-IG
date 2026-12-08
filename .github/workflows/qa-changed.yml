@@ -1,3 +1,14 @@
+# A "strict" QA check on the changed artifacts in this branch.
+#
+# This workflow needs to have some ART-DECOR artifacts. Due to security
+# considerations, these artifacts can only be downloaded using a self-hosted
+# runner, and this may only be fired on the push trigger -- otherwise,
+# non-privileged users can start this self-hosted runner from a fork. So this
+# workflow re-uses A-D artifacts generated using the generate.yml workflow.
+#
+# In rare cases, this workflow is started before the generate workflow
+# completes, and will fail. If this happens, manually re-run the workflow.
+
 name: Profile QA - changed files
 on: [pull_request]
 
@@ -7,11 +18,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
-      - name: GB QA
-        uses: Nictiz/Nictiz-tooling-R4-QA@6.9.11
+      - name: Download ART-DECOR artifacts from latest generation
+        uses: dawidd6/action-download-artifact@v26
+        with:
+          workflow: generate.yml
+          name: ART-DECOR-artifacts-${{ github.head_ref }}
+          path: generated
+      - name: GBB QA
+        uses: Nictiz/Nictiz-tooling-R4-QA@7.0.3
         with:
           changed-only: true
           extensible-binding-warnings: true
