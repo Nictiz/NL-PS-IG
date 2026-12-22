@@ -998,7 +998,7 @@
       <slicing>
         <discriminator>
           <type value="type" />
-          <path value="$this" />
+          <path value="$this.resolve()" />
         </discriminator>
         <rules value="open" />
       </slicing>
@@ -1271,7 +1271,7 @@
       <slicing>
         <discriminator>
           <type value="type" />
-          <path value="$this" />
+          <path value="$this.resolve()" />
         </discriminator>
         <rules value="open" />
       </slicing>
@@ -1800,7 +1800,7 @@
       <slicing>
         <discriminator>
           <type value="type" />
-          <path value="$this" />
+          <path value="$this.resolve()" />
         </discriminator>
         <rules value="open" />
       </slicing>
@@ -2073,7 +2073,7 @@
       <slicing>
         <discriminator>
           <type value="type" />
-          <path value="$this" />
+          <path value="$this.resolve()" />
         </discriminator>
         <rules value="open" />
       </slicing>
