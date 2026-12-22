@@ -840,7 +840,7 @@
     </element>
     <element id="Composition.section:sectionProblems.extension:note.url">
       <path value="Composition.section.extension.url" />
-      <fixedUri value="note" />
+      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
     </element>
     <element id="Composition.section:sectionProblems.extension:note.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -1113,7 +1113,7 @@
     </element>
     <element id="Composition.section:sectionAllergies.extension:note.url">
       <path value="Composition.section.extension.url" />
-      <fixedUri value="note" />
+      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
     </element>
     <element id="Composition.section:sectionAllergies.extension:note.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -1396,7 +1396,7 @@
     </element>
     <element id="Composition.section:sectionMedications.extension:note.url">
       <path value="Composition.section.extension.url" />
-      <fixedUri value="note" />
+      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
     </element>
     <element id="Composition.section:sectionMedications.extension:note.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -1642,7 +1642,7 @@
     </element>
     <element id="Composition.section:sectionProceduresHx.extension:note.url">
       <path value="Composition.section.extension.url" />
-      <fixedUri value="note" />
+      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
     </element>
     <element id="Composition.section:sectionProceduresHx.extension:note.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -1915,7 +1915,7 @@
     </element>
     <element id="Composition.section:sectionMedicalDevices.extension:note.url">
       <path value="Composition.section.extension.url" />
-      <fixedUri value="note" />
+      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
     </element>
     <element id="Composition.section:sectionMedicalDevices.extension:note.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
