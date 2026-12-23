@@ -517,14 +517,13 @@
       </extension>
       <path value="Composition.attester.party" />
       <short value="legalAuthenticator" />
-      <definition value="The person or organisation taking responsibility for the content of the document." />
+      <definition value="The person taking responsibility for the content of the document." />
       <alias value="JuridischVerantwoordelijke" />
       <min value="1" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Practitioner" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-PractitionerRole" />
-        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Organization" />
       </type>
       <mustSupport value="true" />
       <mapping>
