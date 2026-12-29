@@ -6,7 +6,7 @@ Dit ontwerp beschrijft de uitwisselingstechnieken van de Patient Summary voor Ne
 
 De NL-PS is een Nederlandse invulling van de [European Patient Summary (EPS)][eps], die voortbouwt op de [International Patient Summary (IPS)][ips]. Conformiteit aan de [EPS][eps] wordt gewaarborgd door middel van de ["complies with profile"][complies]-extensie.
 
-De [EPS][eps] bevat ook een [Bundle-profiel][bundle] met [IPS][ips] obligations en [EPS][eps] FHIR-profielen. De NL-PS heeft dit profiel nog niet overgenomen en aangevuld met de nederlandse context. We verwachten dat de NL-PS wordt verstuurd volgens de [FHIR-document][fhirdoc] specificatie, waarbij alle resources die voorkomen in de Composition-resource worden meegestuurd in de Bundle.
+De [EPS][eps] bevat ook een [Bundle-profiel][bundle] met [IPS][ips] obligations en [EPS][eps] FHIR-profielen. De NL-PS heeft dit profiel nog niet overgenomen en aangevuld met de Nederlandse context. We verwachten dat de NL-PS wordt verstuurd volgens de [FHIR-document][fhirdoc] paradigma, waarbij alle resources die voorkomen in de Composition-resource worden meegestuurd in de Bundle.
 
 De [EPS][eps] (en [IPS][ips]) voegt hieraan toe:
 
