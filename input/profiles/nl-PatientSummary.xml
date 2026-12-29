@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="nl-PatientSummary" />
-  <extension
-    url="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">
-    <valueCanonical
-      value="http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps"/>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">
+    <valueCanonical value="http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" />
   </extension>
   <url value="http://ig.nictiz.nl/nlps/StructureDefinition/nl-PatientSummary" />
   <name value="NlPatientSummary" />
@@ -29,9 +27,9 @@
     <name value="Information requirements for PatientSummary" />
   </mapping>
   <mapping>
-    <identity value="NLPS-PatientSummary-v0.1" />
+    <identity value="lm-PatientSummary" />
     <uri value="http://ig.nictiz.nl/nlps/StructureDefinition/PatientSummary" />
-    <name value="Dataset NLPS-PatientSummary-v0.1" />
+    <name value="Logical model for the Patient Summary for the Netherlands" />
   </mapping>
   <kind value="resource" />
   <abstract value="false" />
@@ -63,12 +61,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="007" />
+        <map value="7" />
         <comment value="Language" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-32" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.language" />
         <comment value="Language" />
       </mapping>
     </element>
@@ -79,10 +77,6 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Composition.version" />
       </type>
-    </element>
-    <element id="Composition.extension:version.url">
-      <path value="Composition.extension.url" />
-      <fixedUri value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Composition.version" />
     </element>
     <element id="Composition.extension:version.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -108,12 +102,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="011" />
+        <map value="11" />
         <comment value="Version" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-36" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.version" />
         <comment value="Version" />
       </mapping>
     </element>
@@ -142,12 +136,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="003" />
+        <map value="3" />
         <comment value="Identifier" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-24" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.identifier" />
         <comment value="Identifier" />
       </mapping>
     </element>
@@ -175,12 +169,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="006" />
+        <map value="6" />
         <comment value="Status" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-31" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.status" />
         <comment value="Status" />
       </mapping>
     </element>
@@ -212,7 +206,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="008" />
+        <map value="8" />
+        <comment value="Type" />
+      </mapping>
+      <mapping>
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.type" />
         <comment value="Type" />
       </mapping>
     </element>
@@ -240,12 +239,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="021" />
+        <map value="21" />
         <comment value="ServiceSpecialty" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-50" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.serviceSpecialty" />
         <comment value="ServiceSpecialty" />
       </mapping>
     </element>
@@ -278,12 +277,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="002" />
+        <map value="2" />
         <comment value="Subject" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-23" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.subject" />
         <comment value="Patient" />
       </mapping>
     </element>
@@ -311,12 +310,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="005" />
+        <map value="5" />
         <comment value="Date" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-30" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.date" />
         <comment value="Date" />
       </mapping>
     </element>
@@ -353,28 +352,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="004" />
+        <map value="4" />
         <comment value="Author" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-26" />
-        <comment value="PractitionerRole" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-27" />
-        <comment value="Pracititioner" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-28" />
-        <comment value="Organization" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-29" />
-        <comment value="Device" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.author[x]" />
+        <comment value="Author" />
       </mapping>
     </element>
     <element id="Composition.title">
@@ -401,12 +385,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="009" />
+        <map value="9" />
         <comment value="Title" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-34" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.title" />
         <comment value="Title" />
       </mapping>
     </element>
@@ -428,12 +412,12 @@
       <alias value="JuridischeAuthenticatie" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="016" />
+        <map value="16" />
         <comment value="legalAuthentication" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-43" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.legalAuthentication" />
         <comment value="legalAuthentication" />
       </mapping>
     </element>
@@ -460,7 +444,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="019" />
+        <map value="19" />
+        <comment value="mode of legal authentication" />
+      </mapping>
+      <mapping>
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.legalAuthentication.mode" />
         <comment value="mode of legal authentication" />
       </mapping>
     </element>
@@ -489,13 +478,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="018" />
+        <map value="18" />
         <comment value="dateTime of legal authentication" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-48" />
-        <comment value="DateTime" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.legalAuthentication.dateTime" />
+        <comment value="dateTime of legal authentication" />
       </mapping>
     </element>
     <element id="Composition.attester:legalAuthenticator.party">
@@ -528,23 +517,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="017" />
-        <comment value="legalAuthenticator" />
+        <map value="17" />
+        <comment value="legalAuthenticator[x]" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-46" />
-        <comment value="Practitioner" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-45" />
-        <comment value="PractitionerRole" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-47" />
-        <comment value="Organization" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.legalAuthentication.legalAuthenticator[x]" />
+        <comment value="legalAuthenticator[x]" />
       </mapping>
     </element>
     <element id="Composition.attester:validator">
@@ -555,12 +534,12 @@
       <alias value="Validator" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="012" />
+        <map value="12" />
         <comment value="attestation" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-37" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.attestation" />
         <comment value="Validator" />
       </mapping>
     </element>
@@ -587,7 +566,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="014" />
+        <map value="14" />
+        <comment value="Mode of attestion" />
+      </mapping>
+      <mapping>
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.attestation.mode" />
         <comment value="Mode of attestion" />
       </mapping>
     </element>
@@ -616,13 +600,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="015" />
-        <comment value="dateTime of attestation" />
+        <map value="15" />
+        <comment value="DateTime of attestation" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-42" />
-        <comment value="DateTime" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.attestation.dateTime" />
+        <comment value="DateTime of attestation" />
       </mapping>
     </element>
     <element id="Composition.attester:validator.party">
@@ -651,28 +635,17 @@
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Practitioner" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-PractitionerRole" />
-        <!--<targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Device" />-->
       </type>
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="013" />
+        <map value="13" />
         <comment value="attester[x]" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-40" />
-        <comment value="Practitioner" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-39" />
-        <comment value="PractitionerRole" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-41" />
-        <comment value="Device" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.attestation.attester[x]" />
+        <comment value="attester[x]" />
       </mapping>
     </element>
     <element id="Composition.custodian">
@@ -703,12 +676,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="022" />
+        <map value="22" />
         <comment value="custodian" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-52" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.custodian" />
         <comment value="Organization" />
       </mapping>
     </element>
@@ -736,12 +709,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="020" />
+        <map value="20" />
         <comment value="eventType" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-49" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.eventType" />
         <comment value="EventType" />
       </mapping>
     </element>
@@ -769,12 +742,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="010" />
+        <map value="10" />
         <comment value="Period" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-172" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.period" />
         <comment value="Period" />
       </mapping>
     </element>
@@ -788,6 +761,100 @@
         <rules value="open" />
       </slicing>
       <min value="5" />
+    </element>
+    <element id="Composition.section.extension:section-note">
+      <path value="Composition.section.extension" />
+      <sliceName value="section-note" />
+      <short value="Additional notes that apply to the section (but not to specific resource)." />
+      <definition value="Additional notes that apply to the section (but not to specific resource)." />
+      <type>
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/note" />
+      </type>
+      <mustSupport value="true" />
+    </element>
+    <element id="Composition.section.title">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Composition.section.title" />
+      <short value="Title" />
+      <definition value="The label for this particular section. This will be part of the rendered content for the document, and is often used to build a table of contents." />
+      <alias value="Titel" />
+      <min value="1" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-PatientSummary" />
+        <map value="26" />
+        <comment value="Title" />
+      </mapping>
+    </element>
+    <element id="Composition.section.code">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Composition.section.code" />
+      <short value="Code" />
+      <alias value="Code" />
+      <min value="1" />
+      <mustSupport value="true" />
+    </element>
+    <element id="Composition.section.text">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Composition.section.text" />
+      <min value="1" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-PatientSummary" />
+        <map value="26" />
+        <comment value="Note" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-PatientSummary" />
+        <map value="27" />
+        <comment value="Generated narrative" />
+      </mapping>
     </element>
     <element id="Composition.section:sectionProblems">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -823,59 +890,25 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="033" />
-        <comment value="problems" />
+        <map value="31" />
+        <comment value="Section: Problems" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-147" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.problems" />
         <comment value="Problems" />
       </mapping>
     </element>
-    <element id="Composition.section:sectionProblems.extension:note">
+    <element id="Composition.section:sectionProblems.extension:section-note">
       <path value="Composition.section.extension" />
-      <sliceName value="note" />
-      <isModifier value="false" />
-    </element>
-    <element id="Composition.section:sectionProblems.extension:note.url">
-      <path value="Composition.section.extension.url" />
-      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
-    </element>
-    <element id="Composition.section:sectionProblems.extension:note.value[x]">
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
-        </extension>
-      </extension>
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHALL:no-error" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
-        </extension>
-      </extension>
-      <path value="Composition.section.extension.value[x]" />
-      <short value="Note" />
-      <definition value="Free text notes by the health professional." />
-      <alias value="Notitie" />
+      <sliceName value="section-note" />
+      <short value="Additional notes that apply to the section (but not to specific resource)." />
+      <definition value="Additional notes that apply to the section (but not to specific resource)." />
       <type>
-        <code value="string" />
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/note" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-PatientSummary" />
-        <map value="037" />
-        <comment value="note" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-148" />
-        <comment value="Note" />
-      </mapping>
     </element>
     <element id="Composition.section:sectionProblems.title">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -902,12 +935,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="039" />
-        <comment value="title" />
+        <map value="26" />
+        <comment value="Title" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-149" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.problems.title" />
         <comment value="Title" />
       </mapping>
     </element>
@@ -939,8 +972,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="038" />
-        <comment value="code" />
+        <map value="32" />
+        <comment value="Section code: Problem list - Reported" />
       </mapping>
     </element>
     <element id="Composition.section:sectionProblems.text">
@@ -967,13 +1000,18 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="034" />
-        <comment value="generatedNarrative" />
+        <map value="27" />
+        <comment value="Note" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-160" />
-        <comment value="GeneratedNarrative" />
+        <identity value="requirements-PatientSummary" />
+        <map value="34" />
+        <comment value="Generated narrative" />
+      </mapping>
+      <mapping>
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.problems.generatedNarrative" />
+        <comment value="Generated narrative" />
       </mapping>
     </element>
     <element id="Composition.section:sectionProblems.entry">
@@ -1012,21 +1050,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="035" />
-        <comment value="problem" />
-      </mapping>
-    </element>
-    <element id="Composition.section:sectionProblems.entry:problem">
-      <path value="Composition.section.entry" />
-      <sliceName value="problem" />
-      <type>
-        <code value="Reference" />
-        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Condition" />
-      </type>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-167" />
-        <comment value="Condition" />
+        <map value="25" />
+        <comment value="Entry" />
       </mapping>
     </element>
     <element id="Composition.section:sectionProblems.emptyReason">
@@ -1053,12 +1078,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="036" />
+        <map value="24" />
         <comment value="emptyReason" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-164" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.problems.emptyReason" />
         <comment value="EmptyReason" />
       </mapping>
     </element>
@@ -1096,59 +1121,25 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="024" />
-        <comment value="allergiesAndIntolerances" />
+        <map value="29" />
+        <comment value="Section: Allergies and intolerances" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-74" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.allergiesAndIntolerances" />
         <comment value="AllergiesAndIntolerances" />
       </mapping>
     </element>
-    <element id="Composition.section:sectionAllergies.extension:note">
+    <element id="Composition.section:sectionAllergies.extension:section-note">
       <path value="Composition.section.extension" />
-      <sliceName value="note" />
-      <isModifier value="false" />
-    </element>
-    <element id="Composition.section:sectionAllergies.extension:note.url">
-      <path value="Composition.section.extension.url" />
-      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
-    </element>
-    <element id="Composition.section:sectionAllergies.extension:note.value[x]">
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
-        </extension>
-      </extension>
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHALL:no-error" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
-        </extension>
-      </extension>
-      <path value="Composition.section.extension.value[x]" />
-      <short value="Note" />
-      <definition value="Free text notes by the health professional." />
-      <alias value="Notitie" />
+      <sliceName value="section-note" />
+      <short value="Additional notes that apply to the section (but not to specific resource)." />
+      <definition value="Additional notes that apply to the section (but not to specific resource)." />
       <type>
-        <code value="string" />
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/note" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-PatientSummary" />
-        <map value="030" />
-        <comment value="note" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-75" />
-        <comment value="Note" />
-      </mapping>
     </element>
     <element id="Composition.section:sectionAllergies.title">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -1175,12 +1166,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="032" />
-        <comment value="title" />
+        <map value="26" />
+        <comment value="Title" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-76" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.allergiesAndIntolerances.title" />
         <comment value="Title" />
       </mapping>
     </element>
@@ -1212,8 +1203,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="031" />
-        <comment value="code" />
+        <map value="30" />
+        <comment value="Section code:  Allergies and adverse reactions Document" />
       </mapping>
     </element>
     <element id="Composition.section:sectionAllergies.text">
@@ -1240,12 +1231,17 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="025" />
-        <comment value="generatedNarrative" />
+        <map value="27" />
+        <comment value="Note" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-87" />
+        <identity value="requirements-PatientSummary" />
+        <map value="28" />
+        <comment value="Generated Narrative" />
+      </mapping>
+      <mapping>
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.allergiesAndIntolerances.generatedNarrative" />
         <comment value="GeneratedNarrative" />
       </mapping>
     </element>
@@ -1285,21 +1281,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="026" />
-        <comment value="Entry.AllergyIntolerance" />
-      </mapping>
-    </element>
-    <element id="Composition.section:sectionAllergies.entry:allergyOrIntolerance">
-      <path value="Composition.section.entry" />
-      <sliceName value="allergyOrIntolerance" />
-      <type>
-        <code value="Reference" />
-        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-AllergyIntolerance" />
-      </type>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-92" />
-        <comment value="AllergyIntolerance" />
+        <map value="25" />
+        <comment value="Entry" />
       </mapping>
     </element>
     <element id="Composition.section:sectionAllergies.emptyReason">
@@ -1326,22 +1309,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="027" />
+        <map value="24" />
         <comment value="emptyReason" />
       </mapping>
       <mapping>
-        <identity value="requirements-PatientSummary" />
-        <map value="028" />
-        <comment value="emptyReason" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-PatientSummary" />
-        <map value="029" />
-        <comment value="EmptyReason" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-91" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.allergiesAndIntolerances.emptyReason" />
         <comment value="EmptyReason" />
       </mapping>
     </element>
@@ -1379,59 +1352,25 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="040" />
-        <comment value="medicationSummary" />
+        <map value="33" />
+        <comment value="Section: Medication summary" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-129" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.medicationSummary" />
         <comment value="MedicationSummary" />
       </mapping>
     </element>
-    <element id="Composition.section:sectionMedications.extension:note">
+    <element id="Composition.section:sectionMedications.extension:section-note">
       <path value="Composition.section.extension" />
-      <sliceName value="note" />
-      <isModifier value="false" />
-    </element>
-    <element id="Composition.section:sectionMedications.extension:note.url">
-      <path value="Composition.section.extension.url" />
-      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
-    </element>
-    <element id="Composition.section:sectionMedications.extension:note.value[x]">
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
-        </extension>
-      </extension>
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHALL:no-error" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
-        </extension>
-      </extension>
-      <path value="Composition.section.extension.value[x]" />
-      <short value="Note" />
-      <definition value="Free text notes by the health professional." />
-      <alias value="Notitie" />
+      <sliceName value="section-note" />
+      <short value="Additional notes that apply to the section (but not to specific resource)." />
+      <definition value="Additional notes that apply to the section (but not to specific resource)." />
       <type>
-        <code value="string" />
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/note" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-PatientSummary" />
-        <map value="044" />
-        <comment value="note" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-130" />
-        <comment value="Note" />
-      </mapping>
     </element>
     <element id="Composition.section:sectionMedications.title">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -1458,12 +1397,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="046" />
-        <comment value="title" />
+        <map value="26" />
+        <comment value="Title" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-131" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.allergiesAndIntolerances.title" />
         <comment value="Title" />
       </mapping>
     </element>
@@ -1489,14 +1428,14 @@
       <patternCodeableConcept>
         <coding>
           <system value="http://loinc.org" />
-          <code value="10160-0" />
+          <code value="48765-2" />
         </coding>
       </patternCodeableConcept>
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="045" />
-        <comment value="code" />
+        <map value="34" />
+        <comment value="Section code: History of Medication use Narrative" />
       </mapping>
     </element>
     <element id="Composition.section:sectionMedications.text">
@@ -1523,12 +1462,17 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="041" />
+        <map value="27" />
+        <comment value="Note" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-PatientSummary" />
+        <map value="28" />
         <comment value="generatedNarrative" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-142" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.medicationSummary.generatedNarrative" />
         <comment value="GeneratedNarrative" />
       </mapping>
     </element>
@@ -1554,8 +1498,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="042" />
-        <comment value="medicationUse" />
+        <map value="25" />
+        <comment value="Entry" />
       </mapping>
     </element>
     <element id="Composition.section:sectionMedications.emptyReason">
@@ -1582,12 +1526,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="043" />
+        <map value="24" />
         <comment value="emptyReason" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-146" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.medicationSummary.emptyReason" />
         <comment value="EmptyReason" />
       </mapping>
     </element>
@@ -1625,59 +1569,25 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="054" />
-        <comment value="Procedures" />
+        <map value="37" />
+        <comment value="Section: Procedures" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-93" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.procedures" />
         <comment value="Procedures" />
       </mapping>
     </element>
-    <element id="Composition.section:sectionProceduresHx.extension:note">
+    <element id="Composition.section:sectionProceduresHx.extension:section-note">
       <path value="Composition.section.extension" />
-      <sliceName value="note" />
-      <isModifier value="false" />
-    </element>
-    <element id="Composition.section:sectionProceduresHx.extension:note.url">
-      <path value="Composition.section.extension.url" />
-      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
-    </element>
-    <element id="Composition.section:sectionProceduresHx.extension:note.value[x]">
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
-        </extension>
-      </extension>
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHALL:no-error" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
-        </extension>
-      </extension>
-      <path value="Composition.section.extension.value[x]" />
-      <short value="Note" />
-      <definition value="Free text notes by the health professional." />
-      <alias value="Notitie" />
+      <sliceName value="section-note" />
+      <short value="Additional notes that apply to the section (but not to specific resource)." />
+      <definition value="Additional notes that apply to the section (but not to specific resource)." />
       <type>
-        <code value="string" />
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/note" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-PatientSummary" />
-        <map value="058" />
-        <comment value="note" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-94" />
-        <comment value="Note" />
-      </mapping>
     </element>
     <element id="Composition.section:sectionProceduresHx.title">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -1704,12 +1614,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="060" />
-        <comment value="title" />
+        <map value="26" />
+        <comment value="Title" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-95" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.procedures.title" />
         <comment value="Title" />
       </mapping>
     </element>
@@ -1741,8 +1651,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="059" />
-        <comment value="code" />
+        <map value="38" />
+        <comment value="Section code: History of Procedures Document" />
       </mapping>
     </element>
     <element id="Composition.section:sectionProceduresHx.text">
@@ -1769,12 +1679,17 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="055" />
+        <map value="27" />
+        <comment value="Note" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-PatientSummary" />
+        <map value="28" />
         <comment value="generatedNarrative" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-106" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.procedures.generatedNarrative" />
         <comment value="GeneratedNarrative" />
       </mapping>
     </element>
@@ -1814,21 +1729,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="056" />
-        <comment value="procedure" />
-      </mapping>
-    </element>
-    <element id="Composition.section:sectionProceduresHx.entry:procedure">
-      <path value="Composition.section.entry" />
-      <sliceName value="procedure" />
-      <type>
-        <code value="Reference" />
-        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Procedure" />
-      </type>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-165" />
-        <comment value="Procedure" />
+        <map value="25" />
+        <comment value="Entry" />
       </mapping>
     </element>
     <element id="Composition.section:sectionProceduresHx.emptyReason">
@@ -1855,12 +1757,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="057" />
+        <map value="24" />
         <comment value="emptyReason" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-110" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.procedures.emptyReason" />
         <comment value="EmptyReason" />
       </mapping>
     </element>
@@ -1898,59 +1800,25 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="047" />
-        <comment value="medicalDevicesAndImplants" />
+        <map value="35" />
+        <comment value="Section: Medical devices and implants" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-111" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.medicalDevicesAndImplants" />
         <comment value="MedicalDevicesAndImplants" />
       </mapping>
     </element>
-    <element id="Composition.section:sectionMedicalDevices.extension:note">
+    <element id="Composition.section:sectionMedicalDevices.extension:section-note">
       <path value="Composition.section.extension" />
-      <sliceName value="note" />
-      <isModifier value="false" />
-    </element>
-    <element id="Composition.section:sectionMedicalDevices.extension:note.url">
-      <path value="Composition.section.extension.url" />
-      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
-    </element>
-    <element id="Composition.section:sectionMedicalDevices.extension:note.value[x]">
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
-        </extension>
-      </extension>
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHALL:no-error" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
-        </extension>
-      </extension>
-      <path value="Composition.section.extension.value[x]" />
-      <short value="Note" />
-      <definition value="Free text notes by the health professional." />
-      <alias value="Notitie" />
+      <sliceName value="section-note" />
+      <short value="Additional notes that apply to the section (but not to specific resource)." />
+      <definition value="Additional notes that apply to the section (but not to specific resource)." />
       <type>
-        <code value="string" />
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/note" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-PatientSummary" />
-        <map value="051" />
-        <comment value="note" />
-      </mapping>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-19" />
-        <comment value="Note" />
-      </mapping>
     </element>
     <element id="Composition.section:sectionMedicalDevices.title">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -1977,12 +1845,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="053" />
-        <comment value="title" />
+        <map value="26" />
+        <comment value="Title" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-113" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.medicalDevicesAndImplants.title" />
         <comment value="Title" />
       </mapping>
     </element>
@@ -2014,8 +1882,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="052" />
-        <comment value="code" />
+        <map value="36" />
+        <comment value="Section code: History of medical device use" />
       </mapping>
     </element>
     <element id="Composition.section:sectionMedicalDevices.text">
@@ -2042,12 +1910,17 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="048" />
+        <map value="27" />
+        <comment value="Note" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-PatientSummary" />
+        <map value="28" />
         <comment value="generatedNarrative" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-124" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.medicalDevicesAndImplants.generatedNarrative" />
         <comment value="GeneratedNarrative" />
       </mapping>
     </element>
@@ -2087,21 +1960,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="049" />
-        <comment value="deviceUse" />
-      </mapping>
-    </element>
-    <element id="Composition.section:sectionMedicalDevices.entry:deviceStatement">
-      <path value="Composition.section.entry" />
-      <sliceName value="deviceStatement" />
-      <type>
-        <code value="Reference" />
-        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-DeviceUse" />
-      </type>
-      <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-166" />
-        <comment value="DeviceUse" />
+        <map value="25" />
+        <comment value="Entry" />
       </mapping>
     </element>
     <element id="Composition.section:sectionMedicalDevices.emptyReason">
@@ -2128,12 +1988,12 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-PatientSummary" />
-        <map value="050" />
+        <map value="24" />
         <comment value="emptyReason" />
       </mapping>
       <mapping>
-        <identity value="NLPS-PatientSummary-v0.1" />
-        <map value="nlps-dataelement-128" />
+        <identity value="lm-PatientSummary" />
+        <map value="NLPSComposition.medicalDevicesAndImplants.emptyReason" />
         <comment value="EmptyReason" />
       </mapping>
     </element>
