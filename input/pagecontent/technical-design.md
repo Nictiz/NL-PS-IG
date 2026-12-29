@@ -4,21 +4,19 @@ Dit ontwerp beschrijft de uitwisselingstechnieken van de Patient Summary voor Ne
 
 ### Relatie met EPS en IPS
 
-De NL-PS is een Nederlandse invulling van de [European Patient Summary (EPS)][eps], die voortbouwt op de [International Patient Summary (IPS)][ips]. Conformiteit aan de [EPS][eps] wordt gewaarborgd door middel van de ["complies with profile"][complies]-extensie.
+De NL-PS is een Nederlandse invulling van de [European Patient Summary (EPS)][eps], die voortbouwt op de [International Patient Summary (IPS)][ips]. Conformiteit aan de [EPS][eps] wordt gewaarborgd door middel van de ["complies with profile"][complies]-extensie. De NL-PS verwacht dat de gerefereerde FHIR-profielen allemaal [nl-core-profielen][gbb] zijn, zover beschikbaar. Als ze niet beschikbaar zijn, dan zal teruggevallen worden op de [EPS-profielen][eps].
 
 De [EPS][eps] bevat ook een [Bundle-profiel][bundle] met [IPS][ips] obligations en [EPS][eps] FHIR-profielen. De NL-PS heeft dit profiel nog niet overgenomen en aangevuld met de Nederlandse context. We verwachten dat de NL-PS wordt verstuurd volgens de [FHIR-document][fhirdoc] paradigma, waarbij alle resources die voorkomen in de Composition-resource worden meegestuurd in de Bundle.
 
 De [EPS][eps] (en [IPS][ips]) voegt hieraan toe:
 
 1. Dat de Patient-resource een 1..1 kardinaliteit krijgt (het MOET worden meegestuurd).
-2. De volgende obligations op Bundle.identifier, Bundle.timestamp:
-   | **Obligations**                 | **Actor**                        |
-   | ------------------------------- | -------------------------------- |
+2. De volgende obligations op Bundle.identifier, Bundle.timestamp:| **Obligations**                 | **Actor**                  |
+   | ------------------------------------- | -------------------------------- |
    | **SHALL**: [populate][populate] | [Creator (IPS)][Creator (IPS)]   |
    | **SHALL**: [handle][handle]     | [Consumer (IPS)][Consumer (IPS)] |
-3. De volgende obligations op Bundle.composition:
-   | **Obligations**                 | **Actor**                        |
-   | ------------------------------- | -------------------------------- |
+3. De volgende obligations op Bundle.composition:| **Obligations**                 | **Actor**                  |
+   | ------------------------------------- | -------------------------------- |
    | **SHALL**: [populate][populate] | [Creator (IPS)][Creator (IPS)]   |
    | **SHALL**: [handle][handle]     | [Consumer (IPS)][Consumer (IPS)] |
    | **SHOULD**: [display][display]  | [Consumer (IPS)][Consumer (IPS)] |
@@ -29,7 +27,7 @@ De [EPS][eps] (en [IPS][ips]) voegt hieraan toe:
 
 ##### FHIR-operaties
 
-Door de relatie met de IPS kan de NL-PS via de FHIR-operaties [\$summary][summary] of [\$docref][docref] worden opgevraagd, zie de pagina [IPS Data Generation and Inclusion][inclusion]. De operatie ondersteunt GET en POST; de voorbeelden gebruiken GET.
+Door de relatie met de IPS kan de NL-PS via de FHIR-operaties [summary][summary] of [docref][docref] worden opgevraagd, zie de pagina [IPS Data Generation and Inclusion][inclusion]. De operatie ondersteunt GET en POST; de voorbeelden gebruiken GET.
 
 Voor $summary specificeert de client het NL-PS-Composition-profiel met de parameter `profile`. Deze parameter is binnen NL-PS verplicht, hoewel deze in de IPS-operatiedefinitie optioneel is. De server moet dit profiel ondersteunen.
 
@@ -48,6 +46,7 @@ In de query is expliciet geen methode van patiëntselectie gekozen. Hiervoor ver
 [eps]: https://build.fhir.org/ig/hl7-eu/eps/en/index.html
 [ips]: https://build.fhir.org/ig/HL7/fhir-ips/en/index.html
 [complies]: https://build.fhir.org/ig/HL7/fhir-extensions/en/StructureDefinition-structuredefinition-compliesWithProfile.html
+[gbb]: https://ig.nictiz.nl/gbb
 [bundle]: https://hl7.eu/fhir/eps/1.0.0-ballot/StructureDefinition-bundle-eu-eps.html
 [fhirdoc]: https://hl7.org/fhir/R4/documents.html
 [Creator (IPS)]: http://hl7.org/fhir/uv/ips/STU2/ActorDefinition-Creator.html
