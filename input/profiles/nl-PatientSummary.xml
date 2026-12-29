@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="nl-PatientSummary" />
-  <extension
-    url="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">
-    <valueCanonical
-      value="http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps"/>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">
+    <valueCanonical value="http://hl7.eu/fhir/eps/StructureDefinition/composition-eu-eps" />
   </extension>
   <url value="http://ig.nictiz.nl/nlps/StructureDefinition/nl-PatientSummary" />
   <name value="NlPatientSummary" />
@@ -79,10 +77,6 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Composition.version" />
       </type>
-    </element>
-    <element id="Composition.extension:version.url">
-      <path value="Composition.extension.url" />
-      <fixedUri value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Composition.version" />
     </element>
     <element id="Composition.extension:version.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -651,7 +645,6 @@
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Practitioner" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-PractitionerRole" />
-        <!--<targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Device" />-->
       </type>
       <mustSupport value="true" />
       <mapping>
